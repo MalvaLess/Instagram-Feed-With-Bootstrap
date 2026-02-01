@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram feed with Bootstrap</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+      integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script
+      src="https://kit.fontawesome.com/072e5df971.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <style>
+      .nav-pill .nav-link {
+        color: grey;
+      }
+      .nav-pill .nav-link.active {
+        color: black;
+      }
+    </style>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-light bg-light">
+      <div class="container-fluid">
+        <div class="d-flex w-100 justify-content-between">
+          <div>
+            <i class="fa-brands fa-instagram fa-xl"></i>
+            <h5 class="d-inline-block fs-5">Instagram</h5>
+          </div>
+          <div class="d-flex justify-content-end">
+            <!-- Trigger mode -->
+            <button
+              type="button"
+              class="btn btn-outline-success me-2"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal"
+            >
+              New Post
+            </button>
+            <div class="dropdown">
+              <button
+                type="button"
+                class="btn btn-secondary dropdown-toggle"
+                id="dopdownMenuButton1"
+                data-bs-toggle="dropdown"
+                data-bs-target="false"
+              >
+              <i class="fa-solid fa-gear"></i>
+            </button>
+              <ul
+                class="dropdown-menu dropdown-menu-end"
+                aria-labelledby="dropdownMenuButton1"
+              >
+                <li><a href="#" class="dropdown-item">Profile</a></li>
+                <li><a href="#" class="dropdown-item">Accesibility</a></li>
+                <li><a href="#" class="dropdown-item">Privacy and Data</a></li>
+                <li class="dropdowndivider"></li>
+                <li>
+                  <a href="#" class="dropdown-item text-danger">Log Out</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Modal-->
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-label="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">New Ppost</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h6>Caption:</h6>
+            <textarea
+              id="floatingTextarea2"
+              class="form-control"
+              placeholder="Add the caption of your post here"
+            ></textarea>
+            <div class="row p-2">
+              <button class="col-1 border rounded p-1 m-1 btn-light">
+                <i class="fa-solid fa-camera"></i>
+              </button>
+              <button class="col-1 border rounded p-1 m-1 btn-light">
+                <i class="fa-solid fa-location-dot"></i>
+              </button>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-danger"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-outline-success">
+              Upload
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Grid -->
+    <div class="container-fluid p-2">
+      <ul class="nav nav-pill justify-content-center">
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            id="home-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#home"
+            type="button"
+            role="tab"
+            aria-controls="home"
+            aria-selected="true"
+            ><i class="fa-solid fa-table-cells"></i
+          ></a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            id="profile-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#profile"
+            type="button"
+            role="tab"
+            aria-controls="profile"
+            aria-selected="false"
+            ><i class="fa-solid fa-user"></i></i
+          ></a>
+        </li>
+      </ul>
+      <div class="tab-content" id="myTabContent">
+        <!-- Grid 3 photos*row -->
+         <div 
+         class="tab-pane fade show active overflow-hidden"
+         id="home"
+         role="tabpanel"
+         aria-labelledby="home-tab">
+          <div class="row">
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/neo_banana/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/neo/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/louie/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/millie/1920/1080?position=top"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/poppy/1920/1080?position=top"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/1920/1080?position=top"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/neo_2/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/bella/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+            <div class="col-4 p-1">
+              <img
+                style="height: 30vw; object-fit: cover"
+                src="https://placecats.com/g/1920/1080"
+                class="img-fluid w-100"
+                alt=""
+              />
+            </div>
+          </div>
+         </div>
+         <!-- Profile 1 photo*row -->
+          <div 
+          class="tab-pane fade overflow-hidden"
+          id="profile"
+          role="tabpanel"
+          aria-labelledby="profile-tab">
+            <div class="row my-4">
+              <div class="col-6 mx-auto border rounded p-0">
+                <div class="d-flex p-2">
+                  <div class="w-100 fs-4">Neo with a toy Banana</div>
+                  <small class="align-buttom">05/18</small>
+                </div>
+                <img 
+                style="object-fit: cover"
+                src="https://placecats.com/neo_banana/1920/1080"
+                alt=""
+                class="img-fluid w-100 col-12"
+                >
+                <div class="p-2">
+                  <strong>350 Likes</strong>
+                  <p>Example of a cat photo with a toy Banana that you can post on Instagram</p>
+                </div>
+              </div>
+            </div>
+            <div class="row my-4">
+              <div class="col-6 mx-auto border rounded p-0">
+                <div class="d-flex p-2">
+                  <div class="w-100 fs-4">Neo</div>
+                  <small>07/30</small>
+                </div>
+                <img 
+                style="object-fit: cover"
+                src="https://placecats.com/neo/1920/1080"
+                alt=""
+                class="img-fluid w-100 col-12"
+                >
+                <div class="p-2">
+                  <strong>237 Likes</strong>
+                  <p>Example of a cat photo that you can post on Instagram</p>
+              </div>
+            </div>
+            <div class="row my-4"></div>
+            </div>
+            <div class="row my-4">
+            <div class="col-6 mx-auto border rounded p-0">
+              <div class="d-flex p-2">
+                <div class="w-100 fs-4">Louie</div>
+                <small>03/21</small>
+              </div>
+              <img 
+              style="object-fit: cover"
+              src="https://placecats.com/louie/1920/1080"
+              alt=""
+              class="img-fluid w-100 col-12"
+              >
+              <div class="p-2">
+                <strong>284 Likes</strong>
+                <p>Example of a very chill cat photo that you can post on Instagram</p>
+          </div>
+      </div>
+            </div>
+          </div>
+ </div>  
+ </div>         
+ <!-- Bootstrap Functionalities links -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+      integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+      integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
